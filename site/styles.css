@@ -502,7 +502,6 @@ footer { position: relative; z-index: 2; max-width: var(--maxw); margin: clamp(7
   .site-header nav { flex-wrap: nowrap; gap: 15px; }
   .site-header nav a[href='/#packages'],
   .site-header nav a[href='/docs/mcp/'],
-  .site-header nav a[href='/case-studies/'],
   .site-header nav a[href='/#how'],
   .site-header nav a[href='/#why'] { display: none; }
   .docs-wrap { padding-top: 26px; grid-template-columns: minmax(0, 1fr); gap: 30px; }
