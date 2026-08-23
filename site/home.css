@@ -899,7 +899,7 @@ footer {
   :root { --pad: 20px; }
   .frame { background-size: 48px 48px; }
   .site-header nav { gap: 14px; }
-  .site-header nav a[href='/case-studies/'], .site-header nav a[href='/docs/mcp/'] { display: none; }
+  .site-header nav a[href='/docs/mcp/'] { display: none; }
   .hero { padding-top: 70px; }
   .hero h1 { font-size: clamp(42px, 12vw, 62px); }
   .hero-ledger { flex-wrap: wrap; }
